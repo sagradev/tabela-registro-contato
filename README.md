@@ -1,4 +1,5 @@
 Sistema de Cadastro de Contatos
+
 📝 Descrição
 Aplicação web simples para cadastro de contatos (nome e telefone) com armazenamento local no navegador. Permite adicionar novos contatos que persistem mesmo após recarregar a página.
 
